@@ -1,1 +1,1 @@
-Wiki:
+[ГАшгеаШНЕААЕАШнЕ](https://github.com/Ubuntu8406/KAES-mod/wiki/Wiki)
